@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Dhaka-woven sleep mask</title>
+  <desc id="desc">A forest green, saffron and cream sleep mask with Dhaka-inspired geometric textile patterns.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#F5F0E8"/>
+      <stop offset="1" stop-color="#EAF7EF"/>
+    </linearGradient>
+    <pattern id="dhaka" width="84" height="84" patternUnits="userSpaceOnUse">
+      <rect width="84" height="84" fill="#1A5C35"/>
+      <path d="M0 42 H84 M42 0 V84" stroke="#FEF3C7" stroke-width="8"/>
+      <path d="M0 0 L84 84 M84 0 L0 84" stroke="#B45309" stroke-width="5"/>
+      <path d="M42 8 L76 42 L42 76 L8 42 Z" fill="none" stroke="#FFFBEB" stroke-width="5"/>
+      <circle cx="42" cy="42" r="9" fill="#FEF3C7"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="28" stdDeviation="24" flood-color="#1C1917" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="820" fill="url(#bg)"/>
+  <circle cx="166" cy="150" r="118" fill="#D4EEE2" opacity="0.8"/>
+  <circle cx="1040" cy="680" r="170" fill="#FEF3C7" opacity="0.7"/>
+  <g transform="translate(122 114)" opacity="0.58">
+    <path d="M0 0 H956" stroke="#D4EEE2" stroke-width="2"/>
+    <path d="M0 76 H956 M0 152 H956 M0 228 H956 M0 304 H956 M0 380 H956 M0 456 H956 M0 532 H956" stroke="#D4EEE2" stroke-width="2"/>
+  </g>
+  <path d="M210 410 C330 250 504 270 600 376 C696 270 870 250 990 410 C966 566 792 604 600 540 C408 604 234 566 210 410 Z" fill="url(#dhaka)" filter="url(#shadow)"/>
+  <path d="M260 409 C360 302 492 318 557 410 C496 458 384 474 286 454 C272 440 263 425 260 409 Z" fill="#0D3320" opacity="0.78"/>
+  <path d="M940 409 C840 302 708 318 643 410 C704 458 816 474 914 454 C928 440 937 425 940 409 Z" fill="#0D3320" opacity="0.78"/>
+  <path d="M210 410 C330 250 504 270 600 376 C696 270 870 250 990 410" fill="none" stroke="#FFFBEB" stroke-width="15" stroke-linecap="round" opacity="0.9"/>
+  <path d="M270 562 C210 664 125 658 84 588 C55 536 88 482 174 488" fill="none" stroke="#1A5C35" stroke-width="24" stroke-linecap="round"/>
+  <path d="M930 562 C990 664 1075 658 1116 588 C1145 536 1112 482 1026 488" fill="none" stroke="#1A5C35" stroke-width="24" stroke-linecap="round"/>
+  <text x="600" y="693" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="64" font-weight="700" fill="#1A5C35">Dhaka-Woven Sleep Mask</text>
+  <text x="600" y="735" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4" fill="#B45309">FOREST GREEN · SAFFRON · CREAM</text>
+</svg>

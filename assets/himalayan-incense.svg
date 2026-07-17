@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+  <title id="title">Hand-rolled Himalayan incense sticks</title>
+  <desc id="desc">Natural incense sticks resting on Lokta paper with soft smoke and a warm Nepali wellness setting.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0D3320"/>
+      <stop offset="0.54" stop-color="#1A5C35"/>
+      <stop offset="1" stop-color="#B45309"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#FEFDF8"/>
+      <stop offset="1" stop-color="#F5F0E8"/>
+    </linearGradient>
+    <pattern id="grain" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="5" r="1.1" fill="#FFFBEB" opacity="0.12"/>
+      <circle cx="17" cy="20" r="0.8" fill="#1C1917" opacity="0.10"/>
+      <circle cx="26" cy="9" r="1" fill="#FEF3C7" opacity="0.13"/>
+    </pattern>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="820" fill="url(#bg)"/>
+  <rect width="1200" height="820" fill="url(#grain)"/>
+  <circle cx="948" cy="162" r="170" fill="#FEF3C7" opacity="0.16" filter="url(#soft)"/>
+  <circle cx="210" cy="654" r="230" fill="#86EFAC" opacity="0.09" filter="url(#soft)"/>
+  <path d="M0 655 C210 610 340 680 560 628 C750 583 904 512 1200 578 L1200 820 L0 820 Z" fill="#0D3320" opacity="0.34"/>
+  <g transform="translate(210 435) rotate(-8)">
+    <rect x="0" y="0" width="780" height="230" rx="18" fill="url(#paper)" opacity="0.94"/>
+    <path d="M42 42 H720 M42 82 H720 M42 122 H720 M42 162 H720" stroke="#D4EEE2" stroke-width="3" opacity="0.8"/>
+    <path d="M70 195 C190 155 260 228 360 188 C480 138 560 220 705 172" fill="none" stroke="#B45309" stroke-width="5" opacity="0.26"/>
+  </g>
+  <g transform="translate(280 410) rotate(-18)">
+    <rect x="0" y="0" width="620" height="18" rx="9" fill="#6B3F20"/>
+    <rect x="36" y="43" width="620" height="18" rx="9" fill="#8A5428"/>
+    <rect x="78" y="86" width="620" height="18" rx="9" fill="#553017"/>
+    <circle cx="612" cy="9" r="9" fill="#FEF3C7"/>
+    <circle cx="648" cy="52" r="9" fill="#FEF3C7"/>
+    <circle cx="690" cy="95" r="9" fill="#FEF3C7"/>
+  </g>
+  <g fill="none" stroke="#FFFBEB" stroke-linecap="round" opacity="0.48">
+    <path d="M805 322 C760 255 838 220 790 150 C748 88 830 58 822 18" stroke-width="7"/>
+    <path d="M856 335 C826 270 900 240 862 178 C830 126 900 88 892 48" stroke-width="5"/>
+    <path d="M741 337 C710 286 768 238 724 185 C688 141 744 95 734 62" stroke-width="4"/>
+  </g>
+  <g transform="translate(103 96)" opacity="0.9">
+    <rect x="0" y="0" width="236" height="58" rx="29" fill="#FEF3C7"/>
+    <text x="118" y="37" text-anchor="middle" font-family="Lato, Arial, sans-serif" font-size="22" font-weight="700" fill="#1A5C35">FOCUS + SLEEP</text>
+  </g>
+  <text x="102" y="190" font-family="Cormorant Garamond, Georgia, serif" font-size="58" font-weight="700" fill="#FFFBEB">Hand-Rolled</text>
+  <text x="102" y="250" font-family="Cormorant Garamond, Georgia, serif" font-size="58" font-weight="700" fill="#FFFBEB">Himalayan Incense</text>
+</svg>
